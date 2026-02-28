@@ -1,0 +1,34 @@
+{
+    "schemaVersion": 1,
+    "id": "userfinder",
+    "version": "${version}",
+    "name": "User Finder",
+    "description": "A custom player list and finder mod.",
+    "authors": [
+        "User"
+    ],
+    "contact": {
+        "homepage": "https://fabricmc.net/",
+        "sources": "https://github.com/fabricmc/fabric-example-mod"
+    },
+    "license": "MIT",
+    "icon": "assets/speedrunclient/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "com.speedrun.client.ClientMain"
+        ]
+    },
+    "mixins": [
+        "userfinder.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.15.11",
+        "minecraft": "~1.20.1",
+        "java": ">=17",
+        "fabric-api": "*"
+    },
+    "suggests": {
+        "another-mod": "*"
+    }
+}

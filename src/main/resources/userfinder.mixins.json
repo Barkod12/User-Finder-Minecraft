@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "minCompatibilityLevel": "JAVA_17",
+    "package": "com.speedrun.client.mixin",
+    "compatibilityLevel": "JAVA_17",
+    "mixins": [],
+    "client": [
+        "InGameHudMixin",
+        "EntitySpawnMixin",
+        "ChunkCleanupMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

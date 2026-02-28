@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+bin/
+gradle-8.3/
+gradle-8.6/
+
+# Large ZIPs (Delete these manually if you can)
+*.zip
+*.7z
+*.rar
+
+# Logs
+build_log*.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# Fabric
+run/
+.fabric/
